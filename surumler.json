@@ -1,0 +1,357 @@
+{
+ "schema": 1,
+ "tools": {
+  "ekran": {
+   "name": "EXE Ekran Kaydedicisi",
+   "exe": "EXE Ekran Kaydedicisi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/ekran-v1.0.0/EXE_Ekran_Kaydedicisi_Kurulum.exe",
+   "sha256": "d9e4bad92ecf41c52063f6b627a5f586503e12c86ffbf344a251654f8a40fcb0",
+   "size": 86345308,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "youtube": {
+   "name": "YouTube Toolkit",
+   "exe": "YouTubeToolkit.exe",
+   "kind": "inno",
+   "version": "1.2.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/youtube-v1.2.0/YouTubeToolkit_Kurulum.exe",
+   "sha256": "97a29da53712327cf456aa8177af108fde6c9436f910180dcdd149e395175796",
+   "size": 116007714,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "instagram": {
+   "name": "Instagram İndirici",
+   "exe": "InstagramIndirici.exe",
+   "kind": "inno",
+   "version": "1.1.1",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/instagram-v1.1.1/InstagramIndirici_Kurulum.exe",
+   "sha256": "fe84d039a4fcf7e7fdc1d0dd19645b0b198d483d7c2b342d926e2eb27994a1b3",
+   "size": 22189653,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "oyunmodu": {
+   "name": "Oyun Modu",
+   "exe": "OyunModu.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/oyunmodu-v1.0.0/Oyun_Modu_Kurulum.exe",
+   "sha256": "a6aad1ccf5b42a9fe4c0e4c57e3730d24643828739fe2d2273f3218513e8fa58",
+   "size": 16015224,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "monitor": {
+   "name": "Sistem Monitörü",
+   "exe": "SistemMonitoru.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/monitor-v1.0.0/Sistem_Monitoru_Kurulum.exe",
+   "sha256": "1f3d1100ab9453aa20b431d5c87a0c2c92f56f2da0ec694554f8aa63f4030997",
+   "size": 16258377,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "video": {
+   "name": "Video Sıkıştırıcı",
+   "exe": "VideoSikistirici.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/video-v1.0.0/Video_Sikistirici_Kurulum.exe",
+   "sha256": "ef4c719b03817ba9bfbfa42e26534d2fc6caa90db5715149be03ba4a0fe3456b",
+   "size": 77508214,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "ping": {
+   "name": "Ping Ölçer",
+   "exe": "PingOlcer.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/ping-v1.0.0/Ping_Olcer_Kurulum.exe",
+   "sha256": "19d01247b6e3bcacf5a5a07bd5b251bd941d8da078b108c87c3c98fb5b1886c2",
+   "size": 15828882,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "gorsel": {
+   "name": "Görsel Dönüştürücü",
+   "exe": "GorselDonusturucu.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/gorsel-v1.0.0/Gorsel_Donusturucu_Kurulum.exe",
+   "sha256": "28d823bf1e1f36c6fe910d44fc2825e1acdf2280de586abed01db7167c54a448",
+   "size": 19341560,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "ses": {
+   "name": "Ses Araçları",
+   "exe": "SesAraclari.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/ses-v1.0.0/Ses_Araclari_Kurulum.exe",
+   "sha256": "5ccd120bc32c8f3817cf1b6eca0bd6a22c299dcf9f8d71439b9c60ac37bcff62",
+   "size": 78042279,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "baslangic": {
+   "name": "Başlangıç Yöneticisi",
+   "exe": "BaslangicYoneticisi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/baslangic-v1.0.0/Baslangic_Yoneticisi_Kurulum.exe",
+   "sha256": "9cf9a13e0a7280d4ce388e2b9c8a4b2d93bbb16b3e5b5af276aec56d613727e9",
+   "size": 15898743,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "disk": {
+   "name": "Disk Analizcisi",
+   "exe": "DiskAnalizcisi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/disk-v1.0.0/Disk_Analizcisi_Kurulum.exe",
+   "sha256": "df5fc3437ba2a4984084b5d82bc4e2672ac1f1732167e4b54b39c09a75fc7028",
+   "size": 15891445,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "guncelleyici": {
+   "name": "Program Güncelleyici",
+   "exe": "ProgramGuncelleyici.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/guncelleyici-v1.0.0/Program_Guncelleyici_Kurulum.exe",
+   "sha256": "a30ff63f646183b193a4cf8b7f561d982f87327f9d19dc94fdab335e87ddd7c4",
+   "size": 15816172,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "dosya": {
+   "name": "Dosya Düzenleyici",
+   "exe": "DosyaDuzenleyici.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/dosya-v1.0.0/Dosya_Duzenleyici_Kurulum.exe",
+   "sha256": "4f68f856ff9b92d25d4c9ce7cfc30a235dd8162eec7b1e4202b25c0f265a42d6",
+   "size": 15855223,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "wifi": {
+   "name": "Wi-Fi Şifreleri",
+   "exe": "WifiSifreleri.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/wifi-v1.0.0/Wifi_Sifreleri_Kurulum.exe",
+   "sha256": "867c5acb81a29bc9d30de6f9d5be8fda21d8b82f690394e614458ad4ece85b60",
+   "size": 17640189,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "sistembilgisi": {
+   "name": "Sistem Bilgisi",
+   "exe": "SistemBilgisi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/sistembilgisi-v1.0.0/Sistem_Bilgisi_Kurulum.exe",
+   "sha256": "638ac5e64e7f87b3fed581f261f051cfcbe8c45dec16f6bfc33404c4e0c459f1",
+   "size": 15964529,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "klavyefare": {
+   "name": "Klavye ve Fare Testi",
+   "exe": "KlavyeFareTesti.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/klavyefare-v1.0.0/Klavye_Fare_Testi_Kurulum.exe",
+   "sha256": "4905e5bc5b7e33e4da10b0c5107d8960505d7252388765178f44a438f776f93b",
+   "size": 15827514,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "pil": {
+   "name": "Pil Sağlığı",
+   "exe": "PilSagligi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/pil-v1.0.0/Pil_Sagligi_Kurulum.exe",
+   "sha256": "e3fff6c6a3643ab75b65779f1095476fecda8ed49333725af41d7db3f16dd448",
+   "size": 15894730,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "ekrantesti": {
+   "name": "Ekran Testi",
+   "exe": "EkranTesti.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/ekrantesti-v1.0.0/Ekran_Testi_Kurulum.exe",
+   "sha256": "32f591cf044a5ce7fc95b2483913cd1f31bedcbc1b6a55a6359d7494987e7a61",
+   "size": 15812167,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "agtarayici": {
+   "name": "Ağ Tarayıcı",
+   "exe": "AgTarayici.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/agtarayici-v1.0.0/Ag_Tarayici_Kurulum.exe",
+   "sha256": "83a99255423866b7a3032ba12289fecdae5d69504b8456addf8ae16243075e80",
+   "size": 16267349,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "klasorkilidi": {
+   "name": "Klasör Kilidi",
+   "exe": "KlasorKilidi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/klasorkilidi-v1.0.0/Klasor_Kilidi_Kurulum.exe",
+   "sha256": "dddcb9723f95c45f8e3cf8fca53ee2d44e752bccac82a6056f3c248f9b1ec5c1",
+   "size": 18011629,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "pano": {
+   "name": "Pano Geçmişi",
+   "exe": "PanoGecmisi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/pano-v1.0.0/Pano_Gecmisi_Kurulum.exe",
+   "sha256": "4d6987241205782fbf1ed5ad8d701d253b728d539dec09788031b670a3110cbf",
+   "size": 15935179,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "hizlinot": {
+   "name": "Hızlı Not",
+   "exe": "HizliNot.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/hizlinot-v1.0.0/Hizli_Not_Kurulum.exe",
+   "sha256": "df35b6d24e863d4191108a830d655b2c31ade691e67afd6f89e355dcfdb0885b",
+   "size": 15934782,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "disksagligi": {
+   "name": "Disk Sağlığı",
+   "exe": "DiskSagligi.exe",
+   "kind": "inno",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/disksagligi-v1.0.0/Disk_Sagligi_Kurulum.exe",
+   "sha256": "d6cb40ff716292beba5b2d46ab526de80f82a3e420e6c6723113fc18a7223dca",
+   "size": 15815854,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "spamclick": {
+   "name": "Spam Click",
+   "exe": "SpamClick.ps1",
+   "kind": "ps1",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/spamclick-v1.0.0/SpamClick.ps1",
+   "sha256": "2581861eb9ec3fa8fc3bacc32841a43ef5ab41ec864353ab74bcb95b6b7daa74",
+   "size": 8077,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "kapatma": {
+   "name": "Kapatma Zamanlayıcı",
+   "exe": "KapatmaZamanlayici.ps1",
+   "kind": "ps1",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/kapatma-v1.0.0/KapatmaZamanlayici.ps1",
+   "sha256": "d49cdda8513ff845f801c1786ee4fbfddbb6f7d19d447ec966c0927154dfa3a0",
+   "size": 3661,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  },
+  "temizlik": {
+   "name": "Temizlik",
+   "exe": "Temizlik.exe",
+   "kind": "exe",
+   "version": "1.0.0",
+   "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/temizlik-v1.0.0/Temizlik.exe",
+   "sha256": "758a8228b2512c279c13494d42d056ea4b0d9402d24e3ac4c3c0b4c57871d1b6",
+   "size": 7680,
+   "notes": {
+    "tr": "",
+    "en": ""
+   }
+  }
+ },
+ "hub": {
+  "name": "ExeTheGreat",
+  "exe": "ExeTheGreat.exe",
+  "kind": "inno",
+  "version": "1.0.0",
+  "url": "https://github.com/exethegreat/ExeTheGreat/releases/download/hub-v1.0.0/ExeTheGreat_Hafif_Kurulum_1.0.0.exe",
+  "sha256": "3ec66ce209b9e3b19fd6568eeabc58cfa479f3201cf763eab6f546a8b08da2d3",
+  "size": 18955926,
+  "notes": {
+   "tr": "",
+   "en": ""
+  }
+ },
+ "generated": "2026-12-23T00:02:11"
+}
